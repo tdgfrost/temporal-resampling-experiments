@@ -4,7 +4,7 @@ Code is currently as it was at the time of conducting the experiments and has no
 
 ## Reproduction of MIMIC-IV experiments
 Our experiments under src_mimic require credentialled access to the MIMIC-IV v3.1 dataset. The derived dataset can be reproduced by following these instructions:
-1. Go to the Insulin4RL dataset GitHub repository: https://github.com/tdgfrost/insulin4rl
+1. Go to the Insulin4RL dataset GitHub repository: [https://github.com/tdgfrost/insulin4rl](https://github.com/tdgfrost/insulin4rl/tree/v1.0.0)
 2. Follow the instructions for generating the Insulin4RL dataset. However, after cloning the repo (but **before** running generate_dataset.py), edit generate_dataset.py and add a `return` statement after line 86:
 
    ```
